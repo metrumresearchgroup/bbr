@@ -44,11 +44,6 @@ BBI_ARGS = list(
     flag = "--config",
     description = "Path (relative or absolute) to another bbi.yaml to load"
   ),
-  copy_lvl = list(
-    type = "numeric",
-    flag = "--copy_lvl",
-    description = "copy level used for file output from a given (set of) runs"
-  ),
   debug = list(
     type = "logical",
     flag = "--debug",
